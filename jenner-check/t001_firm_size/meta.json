@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_firm_size",
+  "source_file": "SAS Codes/FirmSize.sas",
+  "source_blob_sha": "132e4c6c1cfd8e3281574040bf681750f786e73f",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Computes firm size as log(at) from a small Compustat-shape sample. Original script reads tmp1.sizeraw via an apporto.com LIBNAME and writes to size1..size10 (parallel copies for downstream merges); bundle keeps the DATA step + PROC SORT NODUPKEY + PROC MEANS and stubs the LIBNAME by reading a 22-row CSV into a 'sizeraw' dataset."
+}

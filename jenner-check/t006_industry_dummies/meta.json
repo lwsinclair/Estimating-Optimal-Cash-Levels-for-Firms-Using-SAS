@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_industry_dummies",
+  "source_file": "SAS Codes/IndustryDummies.sas",
+  "source_blob_sha": "246a9ae7b5b55f8776edbdcfc6d7a330b93dd9a6",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Creates 73 two-digit-SIC industry dummies (ind1..ind99) used as fixed-effects controls in both regression models. Includes a PROC FREQ on sic2 to verify the industry coverage in the sample. Original script reads tmp1.dummiesraw via an apporto.com LIBNAME; bundle stubs the LIBNAME with a 16-row sample spanning 6 distinct industries."
+}

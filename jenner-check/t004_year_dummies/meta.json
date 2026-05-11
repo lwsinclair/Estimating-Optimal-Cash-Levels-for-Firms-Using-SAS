@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_year_dummies",
+  "source_file": "SAS Codes/YearDummies.sas",
+  "source_blob_sha": "c753fc812f41518eef62bc6a572f160297901d7d",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Creates 48 year-indicator variables (y1975..y2022) used as fixed-effects controls in the cash-level regression models. Original script reads tmp1.dummiesraw via an apporto.com LIBNAME and writes yeardummiesall1..yeardummiesall10; bundle stubs the LIBNAME with a 17-row Compustat-shape sample and keeps the full y1975..y2022 boolean construction."
+}

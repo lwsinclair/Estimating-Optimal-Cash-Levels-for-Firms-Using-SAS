@@ -1,0 +1,64 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA cashraw
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote cashraw (22 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA a1
+
+
+NOTE: Read 22 rows from cashraw.
+NOTE: Wrote a1 (22 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 22 rows from .
+NOTE: Wrote  (22 rows, 5 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: DATA a2
+
+
+NOTE: Read 22 rows from a1.
+NOTE: Wrote a2 (22 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA a3
+
+
+NOTE: Read 22 rows from a2.
+NOTE: Wrote a3 (22 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 22 rows from .
+NOTE: Wrote  (22 rows, 4 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: DATA a4
+
+
+NOTE: Read 22 rows from a3.
+NOTE: Wrote a4 (22 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=a4
+
+NOTE: PROC PRINT completed: 22 observations printed, 4 variables

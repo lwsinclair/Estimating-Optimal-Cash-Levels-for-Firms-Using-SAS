@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-12T00:00:00Z",
+  "_captured_run_id": "r_019e181674de7c22ac813b7933af42a1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA sizeraw",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

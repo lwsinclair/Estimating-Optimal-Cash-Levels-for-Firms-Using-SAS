@@ -1,0 +1,96 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 200.
+NOTE: DATA dummiesraw
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote dummiesraw (16 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA a1
+
+
+NOTE: Read 16 rows from dummiesraw.
+NOTE: Wrote a1 (16 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA a2
+
+
+NOTE: Read 16 rows from a1.
+NOTE: Wrote a2 (16 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from .
+NOTE: Wrote  (16 rows, 14 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: DATA a3
+
+
+NOTE: Read 16 rows from a2.
+NOTE: Wrote a3 (16 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA a4
+
+
+NOTE: Read 16 rows from a3.
+NOTE: Wrote a4 (16 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from .
+NOTE: Wrote  (16 rows, 5 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: DATA a5
+
+
+NOTE: Read 16 rows from a4.
+NOTE: Wrote a5 (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=a5
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from a5.
+NOTE: Wrote a5 (16 rows, 4 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sic2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA a6
+
+
+NOTE: Read 16 rows from a5.
+NOTE: Wrote a6 (16 rows, 77 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: DATA a7
+
+
+NOTE: Read 16 rows from a6.
+NOTE: Wrote a7 (16 rows, 77 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=a7
+
+NOTE: PROC PRINT completed: 16 observations printed, 8 variables

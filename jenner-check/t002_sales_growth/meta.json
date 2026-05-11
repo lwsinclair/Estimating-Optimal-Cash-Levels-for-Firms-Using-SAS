@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sales_growth",
+  "source_file": "SAS Codes/SalesGrowth.sas",
+  "source_blob_sha": "c828fc46a68cc90658432806376448eb4a9d35d0",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Year-over-year sales growth using LAG(sale) with first.gvkey2 BY-group processing to avoid carrying lag across firm boundaries. Original script reads tmp1.sgraw via an apporto.com LIBNAME and writes sgall1..sgall10; bundle stubs the LIBNAME with a 20-row sample covering 5 firms across 2016-2020 and keeps the DATA/SET/BY logic intact."
+}

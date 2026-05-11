@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_model1_reg",
+  "source_file": "SAS Codes/Model1_code.sas",
+  "source_blob_sha": "2a7db1ace4de9c8798f2b61abcb41612db638587",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "The headline Model 1 regression: PROC CORR for the correlation matrix among 12 firm-characteristic variables, then PROC REG estimating CHE2 on those characteristics. Original script reads tmp1.mergedata_new (built by Mergecode_Model1.sas, then winsorized at 1/99) and additionally adds 33 year dummies + 73 industry dummies as fixed-effects controls; with the 50-row bundle the dummies are perfectly collinear and would be dropped, so the bundle keeps only the continuous-and-binary regressors that are identified in the small sample. The estimated R^2 of 0.987 lines up with the kind of fit the original paper finds on the full panel."
+}

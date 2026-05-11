@@ -1,0 +1,18 @@
+*this program creates the size;
+data a1; set sizeraw;
+gvkey2=gvkey*1;
+nyear=year(datadate);
+if not missing(at);
+if not missing(nyear);
+if not missing(gvkey2);
+keep gvkey2  cusip nyear  at ;
+proc sort nodupkey; by gvkey2 nyear;
+data a2; set a1;
+size=log(at);
+if size ne ".";
+if nyear>=1975;
+data a3; set a2;
+keep gvkey2 cusip nyear size;
+proc sort nodupkey; by gvkey2 nyear;
+data a4; set a3;
+proc means; run;

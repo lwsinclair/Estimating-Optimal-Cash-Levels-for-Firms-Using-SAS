@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-05-12T00:00:00Z",
+  "_captured_run_id": "r_019e181677f17eb09a9faf19146e9c7a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA sgraw",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC PRINT completed: 15 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

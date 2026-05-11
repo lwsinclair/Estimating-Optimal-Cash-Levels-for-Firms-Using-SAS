@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_industry_sigma",
+  "source_file": "SAS Codes/Sigma.sas",
+  "source_blob_sha": "22e9a24b43fb16db932800dee1e96b56a310470a",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Computes industry-level cash-flow standard deviation (sigmacash) by SIC2 for a 20-year rolling window — the 'Industry Sigma' regressor in both Model 1 and Model 2. Original script reads tmp1.industrysigma via an apporto.com LIBNAME; bundle stubs the LIBNAME with a 24-row pre-1984 sample. Two adapter edits: the chained range filter '1964<=nyear<=1983' is written as 'if 1964<=nyear and nyear<=1983' so it evaluates to one boolean rather than two, and an explicit 'run;' is added between the PROC MEANS output block and the next DATA step."
+}

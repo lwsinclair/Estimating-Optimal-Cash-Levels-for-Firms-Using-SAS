@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_cash_ratio",
+  "source_file": "SAS Codes/Cash.sas",
+  "source_blob_sha": "72ed42ca466612e0e9b0f858872f2b7c6c78bb36",
+  "source_commit": "896a665a48efb2d1661817a141386e553895ddf0",
+  "tier": "real_data",
+  "notes": "Builds the central CHE2 cash ratio (cash / (total assets - cash)) used throughout the project's regression models. The original script reads tmp1.cashraw via an apporto.com LIBNAME and writes cashall1..cashall10 (parallel copies for downstream merges); bundle stubs the LIBNAME with a 22-row sample and keeps the DATA-step ratio, NODUPKEY sort, and PROC MEANS intact."
+}
